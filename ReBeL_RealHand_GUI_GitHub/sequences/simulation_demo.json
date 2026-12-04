@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "waypoints": [
+    {"name":"Open both hands","devices":{"left_hand":[98,98,98,98,98,98],"right_hand":[98,98,98,98,98,98]},"speed":20,"before":0,"after":0,"enabled":true,"mode":"concurrent","notes":"Simulation demo only; not validated on hardware.","hand_settle":0.3,"needs_live_review":true},
+    {"name":"Approach","devices":{"left_arm":[-10,-5,10,0,0,0],"right_arm":[10,-5,10,0,0,0]},"speed":30,"before":0,"after":0,"enabled":true,"mode":"concurrent","notes":"Simulation demo only; no collision validation.","hand_settle":0.3,"needs_live_review":true},
+    {"name":"Pregrasp right","devices":{"right_hand":[78,26,75,98,95,92]},"speed":20,"before":0,"after":0,"enabled":true,"mode":"sequential","notes":"Simulation demo only.","hand_settle":0.3,"needs_live_review":true},
+    {"name":"Wait","devices":{},"speed":20,"before":0,"after":0.5,"enabled":true,"mode":"sequential","notes":"Timed wait.","hand_settle":0.3,"needs_live_review":false},
+    {"name":"Return to zero","devices":{"left_arm":[0,0,0,0,0,0],"right_arm":[0,0,0,0,0,0]},"speed":30,"before":0,"after":0,"enabled":true,"mode":"concurrent","notes":"Simulation demo only; no collision validation.","hand_settle":0.3,"needs_live_review":true}
+  ]
+}

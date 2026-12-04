@@ -1,0 +1,20 @@
+{
+  "limits_verified": false,
+  "limits": {
+    "left_arm": [[-180, 180], [-180, 180], [-180, 180], [-180, 180], [-180, 180], [-180, 180]],
+    "right_arm": [[-180, 180], [-180, 180], [-180, 180], [-180, 180], [-180, 180], [-180, 180]]
+  },
+  "addresses": {
+    "left_arm": "192.168.3.11",
+    "right_arm": "192.168.3.14",
+    "left_hand": "PCAN_USBBUS1",
+    "right_hand": "PCAN_USBBUS2"
+  },
+  "ports": {"left_arm": 3920, "right_arm": 3920}
+  ,"sdk_paths": ["sdk/cri_lib", "sdk/realhand/src"]
+  ,"cameras": {
+    "Overhead": {"index": -1, "resolution": "1280x720", "fps": 60, "mirror": false, "rotation": 0, "recording_role": "topcam", "zoom": 0, "exposure": -6, "brightness": 128},
+    "Side": {"index": -1, "resolution": "1280x720", "fps": 60, "mirror": false, "rotation": 0, "recording_role": "frontcam", "zoom": 0, "exposure": -6, "brightness": 128}
+  }
+  ,"experiment": {"output_directory": "recordings"}
+}

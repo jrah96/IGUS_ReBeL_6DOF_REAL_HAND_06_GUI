@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "waypoints": [
+    {
+      "name": "START POSITION",
+      "devices": {
+        "right_arm": [
+          0.13,
+          -4.8,
+          99.66,
+          -0.79,
+          14.52,
+          0.41
+        ],
+        "right_hand": [
+          98.04,
+          92.0,
+          97.65,
+          98.04,
+          97.65,
+          96.34
+        ]
+      },
+      "speed": 90.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "PREGRASP/CLEAR_PACKAGE",
+      "devices": {
+        "right_arm": [
+          -15.17,
+          -21.78,
+          126.07,
+          12.54,
+          27.11,
+          -8.16
+        ],
+        "right_hand": [
+          74.51,
+          28.0,
+          89.8,
+          97.65,
+          91.76,
+          87.06
+        ]
+      },
+      "speed": 80.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "GRASP",
+      "devices": {
+        "right_arm": [
+          18.42,
+          40.0,
+          72.2,
+          144.2,
+          -95.0,
+          -25.27
+        ],
+        "right_hand": [
+          50.98,
+          27.45,
+          56.86,
+          61.96,
+          63.92,
+          43.53
+        ]
+      },
+      "speed": 75.0,
+      "before": 1.0,
+      "after": 2.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LIFT",
+      "devices": {
+        "right_arm": [
+          18.42,
+          29.18,
+          75.71,
+          141.6,
+          -95.0,
+          -21.83
+        ]
+      },
+      "speed": 80.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "SHOW CAMERA",
+      "devices": {
+        "right_arm": [
+          1.7,
+          -21.44,
+          108.31,
+          -0.91,
+          20.12,
+          4.21
+        ]
+      },
+      "speed": 90.0,
+      "before": 0.0,
+      "after": 1.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    }
+  ]
+}

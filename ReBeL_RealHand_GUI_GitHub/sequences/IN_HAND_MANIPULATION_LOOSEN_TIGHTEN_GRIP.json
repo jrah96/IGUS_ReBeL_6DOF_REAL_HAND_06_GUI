@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "waypoints": [
+    {
+      "name": "START POSITION",
+      "devices": {
+        "right_arm": [
+          0.13,
+          -4.8,
+          99.66,
+          -0.79,
+          14.52,
+          0.41
+        ],
+        "right_hand": [
+          98.04,
+          0.0,
+          97.65,
+          98.04,
+          97.65,
+          97.65
+        ]
+      },
+      "speed": 90.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "PREGRASP-CLEAR PACKAGE",
+      "devices": {
+        "right_arm": [
+          -14.62,
+          -8.29,
+          140.0,
+          11.42,
+          -29.29,
+          -1.19
+        ],
+        "right_hand": [
+          87.45,
+          0.0,
+          92.16,
+          98.04,
+          96.65,
+          94.0
+        ]
+      },
+      "speed": 80.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "GRASP POSITION",
+      "devices": {
+        "right_arm": [
+          1.22,
+          15.06,
+          131.41,
+          -0.01,
+          -26.31,
+          3.11
+        ],
+        "right_hand": [
+          58.04,
+          0.0,
+          36.47,
+          56.86,
+          56.86,
+          41.96
+        ]
+      },
+      "speed": 70.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LIFT PACKAGE",
+      "devices": {
+        "right_arm": [
+          1.22,
+          -3.71,
+          129.25,
+          -0.04,
+          -5.39,
+          3.14
+        ],
+        "right_hand": [
+          58.04,
+          0.0,
+          36.47,
+          56.86,
+          56.86,
+          41.96
+        ]
+      },
+      "speed": 80.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "SHOW CAMERA",
+      "devices": {
+        "right_arm": [
+          7.82,
+          4.84,
+          122.81,
+          -4.53,
+          -67.31,
+          3.14
+        ],
+        "right_hand": [
+          58.04,
+          0.0,
+          36.47,
+          56.86,
+          56.86,
+          41.96
+        ]
+      },
+      "speed": 80.0,
+      "before": 0.0,
+      "after": 1.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LOOSEN GRIP 1",
+      "devices": {
+        "right_hand": [
+          60.17,
+          0.0,
+          44.79,
+          74.28,
+          73.86,
+          45.88
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "TIGHTEN GRIP",
+      "devices": {
+        "right_arm": [
+          7.82,
+          4.84,
+          122.81,
+          -4.53,
+          -67.31,
+          3.14
+        ],
+        "right_hand": [
+          58.04,
+          0.0,
+          36.47,
+          56.86,
+          56.86,
+          42.75
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LOOSEN GRIP 1",
+      "devices": {
+        "right_hand": [
+          60.17,
+          0.0,
+          44.79,
+          74.28,
+          73.86,
+          45.88
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "TIGHTEN GRIP",
+      "devices": {
+        "right_arm": [
+          7.82,
+          4.84,
+          122.81,
+          -4.53,
+          -67.31,
+          3.14
+        ],
+        "right_hand": [
+          58.04,
+          0.0,
+          36.47,
+          56.86,
+          56.86,
+          42.75
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LOOSEN GRIP 1",
+      "devices": {
+        "right_hand": [
+          60.17,
+          0.0,
+          44.79,
+          74.28,
+          73.86,
+          45.88
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "TIGHTEN GRIP",
+      "devices": {
+        "right_arm": [
+          7.82,
+          4.84,
+          122.81,
+          -4.53,
+          -67.31,
+          3.14
+        ],
+        "right_hand": [
+          58.04,
+          0.0,
+          36.47,
+          56.86,
+          56.86,
+          42.75
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    }
+  ]
+}

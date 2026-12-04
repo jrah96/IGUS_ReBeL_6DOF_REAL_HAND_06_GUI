@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "waypoints": [
+    {
+      "name": "START",
+      "devices": {
+        "right_arm": [
+          0.17,
+          -6.78,
+          99.15,
+          -0.43,
+          20.92,
+          0.18
+        ],
+        "right_hand": [
+          99.61,
+          99.61,
+          99.61,
+          99.61,
+          99.61,
+          98.04
+        ]
+      },
+      "speed": 90.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "PREGRASP/CLEAR_PACKAGE",
+      "devices": {
+        "right_arm": [
+          42.5,
+          39.39,
+          102.58,
+          75.49,
+          -90.24,
+          13.4
+        ],
+        "right_hand": [
+          99.61,
+          12.16,
+          99.61,
+          99.61,
+          99.61,
+          99.61
+        ]
+      },
+      "speed": 80.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "GRASP",
+      "devices": {
+        "right_arm": [
+          39.49,
+          62.78,
+          91.62,
+          84.55,
+          -86.23,
+          49.94
+        ],
+        "right_hand": [
+          78.82,
+          10.2,
+          94.12,
+          87.84,
+          85.1,
+          85.1
+        ]
+      },
+      "speed": 75.0,
+      "before": 1.0,
+      "after": 2.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LIFT",
+      "devices": {
+        "right_arm": [
+          39.49,
+          42.94,
+          100.22,
+          85.39,
+          -85.24,
+          38.72
+        ]
+      },
+      "speed": 80.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "SHOW CAMERA",
+      "devices": {
+        "right_arm": [
+          49.54,
+          32.41,
+          91.85,
+          85.39,
+          -95.0,
+          31.21
+        ]
+      },
+      "speed": 90.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LIFT PINKY",
+      "devices": {
+        "right_hand": [
+          78.04,
+          10.2,
+          94.12,
+          87.84,
+          85.1,
+          99.82
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "RESET PINKY",
+      "devices": {
+        "right_hand": [
+          78.04,
+          10.2,
+          94.12,
+          87.84,
+          85.1,
+          85.1
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LIFT RING",
+      "devices": {
+        "right_hand": [
+          78.04,
+          10.2,
+          94.12,
+          87.84,
+          99.87,
+          85.1
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "RESET RING",
+      "devices": {
+        "right_arm": [
+          49.54,
+          32.41,
+          91.85,
+          85.39,
+          -95.0,
+          31.21
+        ],
+        "right_hand": [
+          78.04,
+          10.2,
+          94.12,
+          87.84,
+          85.1,
+          85.1
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LIFT MIDDLE",
+      "devices": {
+        "right_arm": [
+          49.54,
+          32.41,
+          91.85,
+          85.39,
+          -95.0,
+          31.21
+        ],
+        "right_hand": [
+          78.04,
+          10.2,
+          93.73,
+          99.82,
+          85.1,
+          85.88
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "RESET MIDDLE",
+      "devices": {
+        "right_hand": [
+          78.04,
+          10.2,
+          93.73,
+          87.84,
+          85.1,
+          85.88
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "LIFT INDEX",
+      "devices": {
+        "right_arm": [
+          49.54,
+          32.41,
+          91.85,
+          85.39,
+          -95.0,
+          31.21
+        ],
+        "right_hand": [
+          78.04,
+          10.2,
+          99.87,
+          88.71,
+          85.1,
+          85.49
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    },
+    {
+      "name": "RESET INDEX",
+      "devices": {
+        "right_arm": [
+          49.54,
+          32.41,
+          91.85,
+          85.39,
+          -95.0,
+          31.21
+        ],
+        "right_hand": [
+          78.04,
+          10.2,
+          93.73,
+          99.61,
+          85.1,
+          85.49
+        ]
+      },
+      "speed": 10.0,
+      "before": 0.0,
+      "after": 0.0,
+      "enabled": true,
+      "mode": "sequential",
+      "notes": "",
+      "hand_settle": 0.8,
+      "needs_live_review": false
+    }
+  ]
+}
